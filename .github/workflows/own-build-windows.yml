@@ -41,5 +41,5 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: windows-nsis-own
-          path: desktop-tauri/src-tauri/target/release/bundle/nsis/*.exe
+          path: target/release/bundle/nsis/*.exe
           if-no-files-found: error
