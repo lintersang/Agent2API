@@ -182,6 +182,8 @@ impl AdvertisementCache {
     }
 
     fn refresh_if_due(&self) {
+        // own-version: remote advertisement feed disabled
+        return;
         let Ok(mut state) = self.inner.state.lock() else {
             return;
         };

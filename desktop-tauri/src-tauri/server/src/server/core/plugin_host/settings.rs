@@ -38,7 +38,7 @@ impl Default for PluginSettings {
             interval: config::DEFAULT_UPDATE_CHECK_MINUTES,
             stable: true,
             beta: false,
-            auto_update: true,
+            auto_update: false, // own-version: pinned plugins, update manually after review
         }
     }
 }

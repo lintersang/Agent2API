@@ -600,7 +600,7 @@ impl Default for ScheduledSettings {
                 interval: DEFAULT_REPORT_AUTO_REFRESH_SECONDS,
             },
             update_check: IntervalTask {
-                enabled: true,
+                enabled: false, // own-version: pinned, no upstream auto-update check
                 interval: DEFAULT_UPDATE_CHECK_MINUTES,
             },
             magpie_plugin_check: IntervalTask {
